@@ -1,0 +1,1381 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3"/>
+    <Property name="alwaysOnTop" type="boolean" value="true"/>
+    <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+      <Color blue="ff" green="ff" red="ff" type="rgb"/>
+    </Property>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1"/>
+    <SyntheticProperty name="generateCenter" type="boolean" value="false"/>
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true"/>
+    <AuxValue name="FormSettings_generateMnemonicsCode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_i18nAutoMode" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_layoutCodeTarget" type="java.lang.Integer" value="1"/>
+    <AuxValue name="FormSettings_listenerGenerationStyle" type="java.lang.Integer" value="0"/>
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false"/>
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2"/>
+  </AuxValues>
+
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Component id="jScrollPane4" alignment="0" max="32767" attributes="0"/>
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="37" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="0" attributes="0">
+                      <Group type="103" groupAlignment="0" max="-2" attributes="0">
+                          <Component id="jLabel2" max="32767" attributes="0"/>
+                          <Component id="jScrollPane1" min="-2" pref="74" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="1" attributes="0">
+                          <Group type="102" alignment="0" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jScrollPane2" alignment="0" min="-2" pref="438" max="-2" attributes="0"/>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+                                      <Component id="jLabel3" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <EmptySpace pref="328" max="32767" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="103" groupAlignment="1" attributes="0">
+                                      <Component id="CPU_Run_Button" min="-2" max="-2" attributes="0"/>
+                                      <Component id="jScrollPane3" min="-2" pref="444" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Component id="jLabel4" min="-2" pref="37" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="1" attributes="0">
+                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="102" alignment="1" attributes="0">
+                                      <Component id="jLabel12" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="Memory_request_TextField" min="-2" pref="47" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="Memory_Protection_Button" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="216" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="102" alignment="1" attributes="0">
+                                      <Component id="jLabel13" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                                      <Component id="jLabel14" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="59" max="-2" attributes="0"/>
+                                      <Component id="jLabel15" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="220" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                          </Group>
+                          <Group type="102" alignment="1" attributes="0">
+                              <Component id="Ready_Queue_Button" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace max="32767" attributes="0"/>
+                              <Component id="jLabel11" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="350" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                  </Group>
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel5" alignment="0" min="-2" max="-2" attributes="0"/>
+                                  <Component id="CPU_Scheduling_Combobox" alignment="0" min="-2" pref="104" max="-2" attributes="0"/>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="10" max="-2" attributes="0"/>
+                                      <Component id="jLabel22" min="-2" pref="48" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="txtQuantum" min="-2" pref="30" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <EmptySpace min="-2" pref="34" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="47" max="-2" attributes="0"/>
+                                      <Group type="103" groupAlignment="1" attributes="0">
+                                          <Component id="Gantt_Chart_Calculator" min="-2" max="-2" attributes="0"/>
+                                          <Component id="Gantt_Chart_Panel" min="-2" max="-2" attributes="0"/>
+                                      </Group>
+                                      <EmptySpace pref="325" max="32767" attributes="0"/>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Component id="jLabel16" pref="0" max="32767" attributes="0"/>
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <Group type="103" groupAlignment="1" max="-2" attributes="0">
+                                                  <Component id="jLabel18" alignment="0" max="32767" attributes="0"/>
+                                                  <Component id="jLabel17" alignment="0" max="32767" attributes="0"/>
+                                              </Group>
+                                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                                  <Group type="102" attributes="0">
+                                      <Component id="jLabel6" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                                  </Group>
+                              </Group>
+                          </Group>
+                          <Group type="102" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="412" max="-2" attributes="0"/>
+                                      <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <Component id="Job_Queue_Button" min="-2" pref="74" max="-2" attributes="0"/>
+                                      <EmptySpace min="-2" pref="144" max="-2" attributes="0"/>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace min="-2" pref="19" max="-2" attributes="0"/>
+                                              <Component id="jLabel7" min="-2" pref="37" max="-2" attributes="0"/>
+                                          </Group>
+                                          <Component id="AWT_TextField" min="-2" pref="69" max="-2" attributes="0"/>
+                                      </Group>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace min="-2" pref="37" max="-2" attributes="0"/>
+                                              <Component id="jLabel8" min="-2" pref="37" max="-2" attributes="0"/>
+                                              <EmptySpace min="-2" pref="13" max="-2" attributes="0"/>
+                                          </Group>
+                                          <Group type="102" alignment="1" attributes="0">
+                                              <EmptySpace max="-2" attributes="0"/>
+                                              <Component id="ATAT_TextField" min="-2" pref="74" max="-2" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace type="separate" max="-2" attributes="0"/>
+                                              <Component id="ARST_TextField" min="-2" pref="73" max="-2" attributes="0"/>
+                                          </Group>
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <EmptySpace min="-2" pref="35" max="-2" attributes="0"/>
+                                              <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                              </Group>
+                              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace min="-2" pref="3" max="-2" attributes="0"/>
+                                      <Group type="103" groupAlignment="1" attributes="0">
+                                          <Component id="IO_Protection_Button" alignment="1" min="-2" max="-2" attributes="0"/>
+                                          <Group type="102" alignment="1" attributes="0">
+                                              <Component id="IO_Protection_Disk0_ComboBox" min="-2" pref="77" max="-2" attributes="0"/>
+                                              <EmptySpace min="-2" pref="27" max="-2" attributes="0"/>
+                                              <Component id="IO_Protection_Disk1_ComboBox" min="-2" max="-2" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                                  <Group type="102" alignment="0" attributes="0">
+                                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                                      <Group type="103" groupAlignment="0" attributes="0">
+                                          <Group type="102" attributes="0">
+                                              <Component id="jLabel19" min="-2" max="-2" attributes="0"/>
+                                              <EmptySpace min="-2" pref="62" max="-2" attributes="0"/>
+                                              <Component id="jLabel20" min="-2" max="-2" attributes="0"/>
+                                          </Group>
+                                          <Group type="102" alignment="0" attributes="0">
+                                              <Component id="Hardware_Hw1_Combo_box" min="-2" max="-2" attributes="0"/>
+                                              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                              <Component id="Hardware_Hw2_Combo_box" min="-2" max="-2" attributes="0"/>
+                                          </Group>
+                                      </Group>
+                                  </Group>
+                              </Group>
+                              <EmptySpace type="separate" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="0" attributes="0">
+                                  <Component id="jLabel21" min="-2" max="-2" attributes="0"/>
+                                  <Component id="IO_Protection_Disk2_ComboBox" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace min="-2" pref="81" max="-2" attributes="0"/>
+                          </Group>
+                          <Group type="102" alignment="1" attributes="0">
+                              <EmptySpace max="-2" attributes="0"/>
+                              <Component id="Hardware_Protection_Button" min="-2" max="-2" attributes="0"/>
+                              <EmptySpace min="-2" pref="217" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                  </Group>
+              </Group>
+          </Group>
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="557" max="-2" attributes="0"/>
+              <Component id="jLabel10" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="0" pref="0" max="32767" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+          <Group type="102" alignment="0" attributes="0">
+              <EmptySpace min="-2" pref="14" max="-2" attributes="0"/>
+              <Component id="jLabel1" min="-2" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <EmptySpace min="-2" pref="9" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel2" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel3" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace type="separate" max="-2" attributes="0"/>
+                      <Component id="jLabel4" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" alignment="0" attributes="0">
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="jScrollPane2" min="-2" pref="110" max="-2" attributes="0"/>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="8" max="-2" attributes="0"/>
+                              <Component id="jScrollPane3" min="-2" pref="47" max="-2" attributes="0"/>
+                              <EmptySpace max="-2" attributes="0"/>
+                              <Component id="CPU_Run_Button" min="-2" max="-2" attributes="0"/>
+                          </Group>
+                      </Group>
+                      <Group type="103" groupAlignment="0" attributes="0">
+                          <Group type="102" attributes="0">
+                              <EmptySpace max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="3" attributes="0">
+                                  <Component id="Ready_Queue_Button" alignment="3" min="-2" max="-2" attributes="0"/>
+                                  <Component id="jLabel11" alignment="3" min="-2" max="-2" attributes="0"/>
+                              </Group>
+                              <EmptySpace max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="3" attributes="0">
+                                  <Component id="jLabel12" alignment="3" min="-2" max="-2" attributes="0"/>
+                                  <Component id="Memory_request_TextField" alignment="3" min="-2" max="-2" attributes="0"/>
+                                  <Component id="Memory_Protection_Button" alignment="3" min="-2" pref="22" max="-2" attributes="0"/>
+                              </Group>
+                          </Group>
+                          <Group type="102" alignment="0" attributes="0">
+                              <EmptySpace min="-2" pref="20" max="-2" attributes="0"/>
+                              <Group type="103" groupAlignment="1" attributes="0">
+                                  <Group type="102" alignment="1" attributes="0">
+                                      <Component id="jLabel9" min="-2" max="-2" attributes="0"/>
+                                      <EmptySpace max="-2" attributes="0"/>
+                                      <Component id="ARST_TextField" min="-2" max="-2" attributes="0"/>
+                                  </Group>
+                                  <Group type="103" alignment="1" groupAlignment="0" attributes="0">
+                                      <Group type="102" alignment="0" attributes="0">
+                                          <Component id="jLabel7" min="-2" max="-2" attributes="0"/>
+                                          <EmptySpace max="-2" attributes="0"/>
+                                          <Component id="AWT_TextField" min="-2" max="-2" attributes="0"/>
+                                      </Group>
+                                      <Group type="102" alignment="0" attributes="0">
+                                          <Component id="jLabel8" min="-2" max="-2" attributes="0"/>
+                                          <EmptySpace max="-2" attributes="0"/>
+                                          <Component id="ATAT_TextField" min="-2" max="-2" attributes="0"/>
+                                      </Group>
+                                  </Group>
+                              </Group>
+                          </Group>
+                      </Group>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <Component id="jScrollPane1" min="-2" pref="159" max="-2" attributes="0"/>
+                      <EmptySpace max="-2" attributes="0"/>
+                      <Component id="Job_Queue_Button" min="-2" max="-2" attributes="0"/>
+                  </Group>
+              </Group>
+              <EmptySpace pref="13" max="32767" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <EmptySpace min="-2" pref="3" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel5" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel6" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel13" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <Group type="102" alignment="0" attributes="0">
+                      <EmptySpace min="-2" pref="13" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel14" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel15" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+              </Group>
+              <EmptySpace max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Group type="102" attributes="0">
+                      <Component id="CPU_Scheduling_Combobox" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel22" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="txtQuantum" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+                  <Component id="Gantt_Chart_Panel" min="-2" max="-2" attributes="0"/>
+                  <Group type="102" attributes="0">
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel16" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="Hardware_Hw1_Combo_box" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="Hardware_Hw2_Combo_box" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                      <Component id="Hardware_Protection_Button" min="-2" pref="22" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+                      <Component id="jLabel17" min="-2" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel19" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel20" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="jLabel21" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                      <EmptySpace min="-2" pref="3" max="-2" attributes="0"/>
+                      <Group type="103" groupAlignment="3" attributes="0">
+                          <Component id="jLabel18" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="IO_Protection_Disk0_ComboBox" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="IO_Protection_Disk1_ComboBox" alignment="3" min="-2" max="-2" attributes="0"/>
+                          <Component id="IO_Protection_Disk2_ComboBox" alignment="3" min="-2" max="-2" attributes="0"/>
+                      </Group>
+                  </Group>
+              </Group>
+              <EmptySpace type="unrelated" max="-2" attributes="0"/>
+              <Group type="103" groupAlignment="0" attributes="0">
+                  <Component id="IO_Protection_Button" min="-2" pref="22" max="-2" attributes="0"/>
+                  <Component id="Gantt_Chart_Calculator" min="-2" max="-2" attributes="0"/>
+              </Group>
+              <EmptySpace max="32767" attributes="0"/>
+              <Component id="jLabel10" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="jScrollPane4" min="-2" pref="184" max="-2" attributes="0"/>
+          </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="jLabel1">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="14" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="33" green="99" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Operating System Simulator"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane1">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="Job_Queue_Table">
+          <Properties>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Arial" size="12" style="1"/>
+            </Property>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="1" rowCount="0">
+                <Column editable="true" title="PID" type="java.lang.String"/>
+              </Table>
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JButton" name="Job_Queue_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Load P"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="Job_Queue_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel2">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Job_Queue"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane2">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="Ready_Queue_Table">
+          <Properties>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="10" rowCount="0">
+                <Column editable="true" title="PID" type="java.lang.String"/>
+                <Column editable="true" title="AT" type="java.lang.String"/>
+                <Column editable="true" title="BT" type="java.lang.String"/>
+                <Column editable="true" title="Priorty" type="java.lang.String"/>
+                <Column editable="true" title="RT" type="java.lang.String"/>
+                <Column editable="true" title="CT" type="java.lang.String"/>
+                <Column editable="true" title="TAT" type="java.lang.String"/>
+                <Column editable="true" title="WT" type="java.lang.String"/>
+                <Column editable="true" title="1st ins" type="java.lang.String"/>
+                <Column editable="true" title="RST" type="java.lang.String"/>
+              </Table>
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="jLabel3">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Ready_Queue"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="Ready_Queue_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Load in R"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="Ready_Queue_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane3">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTable" name="CPU_Table">
+          <Properties>
+            <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+              <Table columnCount="12" rowCount="0">
+                <Column editable="true" title="PID" type="java.lang.String"/>
+                <Column editable="true" title="Base" type="java.lang.String"/>
+                <Column editable="true" title="limit" type="java.lang.String"/>
+                <Column editable="true" title="AT" type="java.lang.String"/>
+                <Column editable="true" title="BT" type="java.lang.String"/>
+                <Column editable="true" title="Priorty" type="java.lang.String"/>
+                <Column editable="true" title="RT" type="java.lang.String"/>
+                <Column editable="true" title="HW1" type="java.lang.String"/>
+                <Column editable="true" title="HW2" type="java.lang.String"/>
+                <Column editable="true" title="file1" type="java.lang.String"/>
+                <Column editable="true" title="file2" type="java.lang.String"/>
+                <Column editable="true" title="file3" type="java.lang.String"/>
+              </Table>
+            </Property>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="jLabel4">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="CPU"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="CPU_Run_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Run P"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="CPU_Run_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="jScrollPane4">
+      <AuxValues>
+        <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+      </AuxValues>
+
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="Outputs_TextField">
+          <Properties>
+            <Property name="columns" type="int" value="20"/>
+            <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+              <Font name="Arial" size="12" style="0"/>
+            </Property>
+            <Property name="rows" type="int" value="5"/>
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="jLabel5">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="CPU Scheduling"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="CPU_Scheduling_Combobox">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="9">
+            <StringItem index="0" value="FCFS"/>
+            <StringItem index="1" value="SJF Non-Preemptive"/>
+            <StringItem index="2" value="SJF Preemptive"/>
+            <StringItem index="3" value="RR"/>
+            <StringItem index="4" value="Priority Non-Preemptive"/>
+            <StringItem index="5" value="Priority Preemptive"/>
+            <StringItem index="6" value=" "/>
+            <StringItem index="7" value=" "/>
+            <StringItem index="8" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel6">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Gantt Chart"/>
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JPanel" name="Gantt_Chart_Panel">
+      <Properties>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="ff" red="ff" type="rgb"/>
+        </Property>
+      </Properties>
+
+      <Layout>
+        <DimensionLayout dim="0">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace max="-2" attributes="0"/>
+                  <Component id="jScrollPane5" pref="344" max="32767" attributes="0"/>
+                  <EmptySpace max="-2" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+        <DimensionLayout dim="1">
+          <Group type="103" groupAlignment="0" attributes="0">
+              <Group type="102" alignment="0" attributes="0">
+                  <EmptySpace min="-2" pref="33" max="-2" attributes="0"/>
+                  <Component id="jScrollPane5" min="-2" pref="51" max="-2" attributes="0"/>
+                  <EmptySpace pref="36" max="32767" attributes="0"/>
+              </Group>
+          </Group>
+        </DimensionLayout>
+      </Layout>
+      <SubComponents>
+        <Container class="javax.swing.JScrollPane" name="jScrollPane5">
+          <AuxValues>
+            <AuxValue name="autoScrollPane" type="java.lang.Boolean" value="true"/>
+          </AuxValues>
+
+          <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout"/>
+          <SubComponents>
+            <Component class="javax.swing.JTable" name="GanttPanel_Gantt_Chart_Table">
+              <Properties>
+                <Property name="model" type="javax.swing.table.TableModel" editor="org.netbeans.modules.form.editors2.TableModelEditor">
+                  <Table columnCount="5" rowCount="1">
+                    <Column editable="true" title="Title 1" type="java.lang.Object"/>
+                    <Column editable="true" title="Title 2" type="java.lang.Object"/>
+                    <Column editable="true" title="Title 3" type="java.lang.Object"/>
+                    <Column editable="true" title="Title 4" type="java.lang.Object"/>
+                    <Column editable="true" title="Title 5" type="java.lang.Object"/>
+                  </Table>
+                </Property>
+                <Property name="columnModel" type="javax.swing.table.TableColumnModel" editor="org.netbeans.modules.form.editors2.TableColumnModelEditor">
+                  <TableColumnModel selectionModel="0">
+                    <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                      <Title/>
+                      <Editor/>
+                      <Renderer/>
+                    </Column>
+                    <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                      <Title/>
+                      <Editor/>
+                      <Renderer/>
+                    </Column>
+                    <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                      <Title/>
+                      <Editor/>
+                      <Renderer/>
+                    </Column>
+                    <Column maxWidth="-1" minWidth="-1" prefWidth="-1" resizable="true">
+                      <Title/>
+                      <Editor/>
+                      <Renderer/>
+                    </Column>
+                  </TableColumnModel>
+                </Property>
+                <Property name="tableHeader" type="javax.swing.table.JTableHeader" editor="org.netbeans.modules.form.editors2.JTableHeaderEditor">
+                  <TableHeader reorderingAllowed="true" resizingAllowed="true"/>
+                </Property>
+              </Properties>
+            </Component>
+          </SubComponents>
+        </Container>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="jLabel7">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="0" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="AWT"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="AWT_TextField">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="horizontalAlignment" type="int" value="0"/>
+        <Property name="text" type="java.lang.String" value="0.0"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="AWT_TextFieldActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel8">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="0" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="ATAT"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="ATAT_TextField">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="horizontalAlignment" type="int" value="0"/>
+        <Property name="text" type="java.lang.String" value="0.0"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel9">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="0" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="ARST"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="ARST_TextField">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="horizontalAlignment" type="int" value="0"/>
+        <Property name="text" type="java.lang.String" value="0.0"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel10">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="18" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="33" green="99" red="ff" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Output"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel11">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Memory Protection"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel12">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Memory Request"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="Memory_request_TextField">
+    </Component>
+    <Component class="javax.swing.JButton" name="Memory_Protection_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Validate"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="Memory_Protection_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel13">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value=" Hardware Protection"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel14">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="HW1"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel15">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="HW2"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel16">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Hardware Request"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="Hardware_Hw1_Combo_box">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="61">
+            <StringItem index="0" value="HW_A"/>
+            <StringItem index="1" value="HW_B"/>
+            <StringItem index="2" value="HW_C"/>
+            <StringItem index="3" value="HW_D"/>
+            <StringItem index="4" value="HW_E"/>
+            <StringItem index="5" value="HW_F"/>
+            <StringItem index="6" value="HW_G"/>
+            <StringItem index="7" value="HW_H"/>
+            <StringItem index="8" value="HW_I"/>
+            <StringItem index="9" value="HW_J"/>
+            <StringItem index="10" value="HW_K"/>
+            <StringItem index="11" value="HW_L"/>
+            <StringItem index="12" value="HW_M"/>
+            <StringItem index="13" value="HW_N"/>
+            <StringItem index="14" value="HW_O"/>
+            <StringItem index="15" value="HW_P"/>
+            <StringItem index="16" value="HW_Q"/>
+            <StringItem index="17" value="HW_R"/>
+            <StringItem index="18" value="HW_S"/>
+            <StringItem index="19" value="HW_T"/>
+            <StringItem index="20" value="HW_U"/>
+            <StringItem index="21" value="HW_V"/>
+            <StringItem index="22" value="HW_W"/>
+            <StringItem index="23" value="HW_X"/>
+            <StringItem index="24" value="HW_Y"/>
+            <StringItem index="25" value="HW_Z"/>
+            <StringItem index="26" value="HW_AA"/>
+            <StringItem index="27" value="HW_AB"/>
+            <StringItem index="28" value="HW_AC"/>
+            <StringItem index="29" value="HW_AD"/>
+            <StringItem index="30" value="HW_AE"/>
+            <StringItem index="31" value="HW_AF"/>
+            <StringItem index="32" value="HW_AG"/>
+            <StringItem index="33" value="HW_AH"/>
+            <StringItem index="34" value="HW_AI"/>
+            <StringItem index="35" value="HW_AJ"/>
+            <StringItem index="36" value="HW_AK"/>
+            <StringItem index="37" value="HW_AL"/>
+            <StringItem index="38" value="HW_AM"/>
+            <StringItem index="39" value="HW_AN"/>
+            <StringItem index="40" value="HW_AO"/>
+            <StringItem index="41" value="HW_AP"/>
+            <StringItem index="42" value="HW_AQ"/>
+            <StringItem index="43" value="HW_AR"/>
+            <StringItem index="44" value="HW_AS"/>
+            <StringItem index="45" value="HW_AT"/>
+            <StringItem index="46" value="HW_AU"/>
+            <StringItem index="47" value="HW_AV"/>
+            <StringItem index="48" value="HW_AW"/>
+            <StringItem index="49" value="HW_AX"/>
+            <StringItem index="50" value="HW_AY"/>
+            <StringItem index="51" value="HW_AZ"/>
+            <StringItem index="52" value="HW_BA"/>
+            <StringItem index="53" value="HW_BB"/>
+            <StringItem index="54" value="HW_BC"/>
+            <StringItem index="55" value="HW_BD"/>
+            <StringItem index="56" value="HW_BE"/>
+            <StringItem index="57" value="HW_BF"/>
+            <StringItem index="58" value="HW_BG"/>
+            <StringItem index="59" value="HW_BH"/>
+            <StringItem index="60" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="Hardware_Hw2_Combo_box">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="61">
+            <StringItem index="0" value="HW_A"/>
+            <StringItem index="1" value="HW_B"/>
+            <StringItem index="2" value="HW_C"/>
+            <StringItem index="3" value="HW_D"/>
+            <StringItem index="4" value="HW_E"/>
+            <StringItem index="5" value="HW_F"/>
+            <StringItem index="6" value="HW_G"/>
+            <StringItem index="7" value="HW_H"/>
+            <StringItem index="8" value="HW_I"/>
+            <StringItem index="9" value="HW_J"/>
+            <StringItem index="10" value="HW_K"/>
+            <StringItem index="11" value="HW_L"/>
+            <StringItem index="12" value="HW_M"/>
+            <StringItem index="13" value="HW_N"/>
+            <StringItem index="14" value="HW_O"/>
+            <StringItem index="15" value="HW_P"/>
+            <StringItem index="16" value="HW_Q"/>
+            <StringItem index="17" value="HW_R"/>
+            <StringItem index="18" value="HW_S"/>
+            <StringItem index="19" value="HW_T"/>
+            <StringItem index="20" value="HW_U"/>
+            <StringItem index="21" value="HW_V"/>
+            <StringItem index="22" value="HW_W"/>
+            <StringItem index="23" value="HW_X"/>
+            <StringItem index="24" value="HW_Y"/>
+            <StringItem index="25" value="HW_Z"/>
+            <StringItem index="26" value="HW_AA"/>
+            <StringItem index="27" value="HW_AB"/>
+            <StringItem index="28" value="HW_AC"/>
+            <StringItem index="29" value="HW_AD"/>
+            <StringItem index="30" value="HW_AE"/>
+            <StringItem index="31" value="HW_AF"/>
+            <StringItem index="32" value="HW_AG"/>
+            <StringItem index="33" value="HW_AH"/>
+            <StringItem index="34" value="HW_AI"/>
+            <StringItem index="35" value="HW_AJ"/>
+            <StringItem index="36" value="HW_AK"/>
+            <StringItem index="37" value="HW_AL"/>
+            <StringItem index="38" value="HW_AM"/>
+            <StringItem index="39" value="HW_AN"/>
+            <StringItem index="40" value="HW_AO"/>
+            <StringItem index="41" value="HW_AP"/>
+            <StringItem index="42" value="HW_AQ"/>
+            <StringItem index="43" value="HW_AR"/>
+            <StringItem index="44" value="HW_AS"/>
+            <StringItem index="45" value="HW_AT"/>
+            <StringItem index="46" value="HW_AU"/>
+            <StringItem index="47" value="HW_AV"/>
+            <StringItem index="48" value="HW_AW"/>
+            <StringItem index="49" value="HW_AX"/>
+            <StringItem index="50" value="HW_AY"/>
+            <StringItem index="51" value="HW_AZ"/>
+            <StringItem index="52" value="HW_BA"/>
+            <StringItem index="53" value="HW_BB"/>
+            <StringItem index="54" value="HW_BC"/>
+            <StringItem index="55" value="HW_BD"/>
+            <StringItem index="56" value="HW_BE"/>
+            <StringItem index="57" value="HW_BF"/>
+            <StringItem index="58" value="HW_BG"/>
+            <StringItem index="59" value="HW_BH"/>
+            <StringItem index="60" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JButton" name="IO_Protection_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Validate"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="IO_Protection_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel17">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="ff" green="33" red="cc" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="I/O Protection"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="Gantt_Chart_Calculator">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Compute Gantt"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="Gantt_Chart_CalculatorActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel18">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="I/O Request"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel19">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Disk 0"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel20">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Disk 1"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel21">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="foreground" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="66" green="ff" red="33" type="rgb"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Disk 2"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="IO_Protection_Disk0_ComboBox">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="91">
+            <StringItem index="0" value="fileA.txt"/>
+            <StringItem index="1" value="fileB.txt"/>
+            <StringItem index="2" value="fileC.txt"/>
+            <StringItem index="3" value="fileD.txt"/>
+            <StringItem index="4" value="fileE.txt"/>
+            <StringItem index="5" value="fileF.txt"/>
+            <StringItem index="6" value="fileG.txt"/>
+            <StringItem index="7" value="fileH.txt"/>
+            <StringItem index="8" value="fileI.txt"/>
+            <StringItem index="9" value="fileJ.txt"/>
+            <StringItem index="10" value="fileK.txt"/>
+            <StringItem index="11" value="fileL.txt"/>
+            <StringItem index="12" value="fileM.txt"/>
+            <StringItem index="13" value="fileN.txt"/>
+            <StringItem index="14" value="fileO.txt"/>
+            <StringItem index="15" value="fileP.txt"/>
+            <StringItem index="16" value="fileQ.txt"/>
+            <StringItem index="17" value="fileR.txt"/>
+            <StringItem index="18" value="fileS.txt"/>
+            <StringItem index="19" value="fileT.txt"/>
+            <StringItem index="20" value="fileU.txt"/>
+            <StringItem index="21" value="fileV.txt"/>
+            <StringItem index="22" value="fileW.txt"/>
+            <StringItem index="23" value="fileX.txt"/>
+            <StringItem index="24" value="fileY.txt"/>
+            <StringItem index="25" value="fileZ.txt"/>
+            <StringItem index="26" value="fileAA.txt"/>
+            <StringItem index="27" value="fileAB.txt"/>
+            <StringItem index="28" value="fileAC.txt"/>
+            <StringItem index="29" value="fileAD.txt"/>
+            <StringItem index="30" value="fileAE.txt"/>
+            <StringItem index="31" value="fileAF.txt"/>
+            <StringItem index="32" value="fileAG.txt"/>
+            <StringItem index="33" value="fileAH.txt"/>
+            <StringItem index="34" value="fileAI.txt"/>
+            <StringItem index="35" value="fileAJ.txt"/>
+            <StringItem index="36" value="fileAK.txt"/>
+            <StringItem index="37" value="fileAL.txt"/>
+            <StringItem index="38" value="fileAM.txt"/>
+            <StringItem index="39" value="fileAN.txt"/>
+            <StringItem index="40" value="fileAO.txt"/>
+            <StringItem index="41" value="fileAP.txt"/>
+            <StringItem index="42" value="fileAQ.txt"/>
+            <StringItem index="43" value="fileAR.txt"/>
+            <StringItem index="44" value="fileAS.txt"/>
+            <StringItem index="45" value="fileAT.txt"/>
+            <StringItem index="46" value="fileAU.txt"/>
+            <StringItem index="47" value="fileAV.txt"/>
+            <StringItem index="48" value="fileAW.txt"/>
+            <StringItem index="49" value="fileAX.txt"/>
+            <StringItem index="50" value="fileAY.txt"/>
+            <StringItem index="51" value="fileAZ.txt"/>
+            <StringItem index="52" value="fileBA.txt"/>
+            <StringItem index="53" value="fileBB.txt"/>
+            <StringItem index="54" value="fileBC.txt"/>
+            <StringItem index="55" value="fileBD.txt"/>
+            <StringItem index="56" value="fileBE.txt"/>
+            <StringItem index="57" value="fileBF.txt"/>
+            <StringItem index="58" value="fileBG.txt"/>
+            <StringItem index="59" value="fileBH.txt"/>
+            <StringItem index="60" value="fileBI.txt"/>
+            <StringItem index="61" value="fileBJ.txt"/>
+            <StringItem index="62" value="fileBK.txt"/>
+            <StringItem index="63" value="fileBL.txt"/>
+            <StringItem index="64" value="fileBM.txt"/>
+            <StringItem index="65" value="fileBN.txt"/>
+            <StringItem index="66" value="fileBO.txt"/>
+            <StringItem index="67" value="fileBP.txt"/>
+            <StringItem index="68" value="fileBQ.txt"/>
+            <StringItem index="69" value="fileBR.txt"/>
+            <StringItem index="70" value="fileBS.txt"/>
+            <StringItem index="71" value="fileBT.txt"/>
+            <StringItem index="72" value="fileBU.txt"/>
+            <StringItem index="73" value="fileBV.txt"/>
+            <StringItem index="74" value="fileBW.txt"/>
+            <StringItem index="75" value="fileBX.txt"/>
+            <StringItem index="76" value="fileBY.txt"/>
+            <StringItem index="77" value="fileBZ.txt"/>
+            <StringItem index="78" value="fileCA.txt"/>
+            <StringItem index="79" value="fileCB.txt"/>
+            <StringItem index="80" value="fileCC.txt"/>
+            <StringItem index="81" value="fileCD.txt"/>
+            <StringItem index="82" value="fileCE.txt"/>
+            <StringItem index="83" value="fileCF.txt"/>
+            <StringItem index="84" value="fileCG.txt"/>
+            <StringItem index="85" value="fileCH.txt"/>
+            <StringItem index="86" value="fileCI.txt"/>
+            <StringItem index="87" value="fileCJ.txt"/>
+            <StringItem index="88" value="fileCK.txt"/>
+            <StringItem index="89" value="fileCL.txt"/>
+            <StringItem index="90" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="IO_Protection_Disk1_ComboBox">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="91">
+            <StringItem index="0" value="fileA.txt"/>
+            <StringItem index="1" value="fileB.txt"/>
+            <StringItem index="2" value="fileC.txt"/>
+            <StringItem index="3" value="fileD.txt"/>
+            <StringItem index="4" value="fileE.txt"/>
+            <StringItem index="5" value="fileF.txt"/>
+            <StringItem index="6" value="fileG.txt"/>
+            <StringItem index="7" value="fileH.txt"/>
+            <StringItem index="8" value="fileI.txt"/>
+            <StringItem index="9" value="fileJ.txt"/>
+            <StringItem index="10" value="fileK.txt"/>
+            <StringItem index="11" value="fileL.txt"/>
+            <StringItem index="12" value="fileM.txt"/>
+            <StringItem index="13" value="fileN.txt"/>
+            <StringItem index="14" value="fileO.txt"/>
+            <StringItem index="15" value="fileP.txt"/>
+            <StringItem index="16" value="fileQ.txt"/>
+            <StringItem index="17" value="fileR.txt"/>
+            <StringItem index="18" value="fileS.txt"/>
+            <StringItem index="19" value="fileT.txt"/>
+            <StringItem index="20" value="fileU.txt"/>
+            <StringItem index="21" value="fileV.txt"/>
+            <StringItem index="22" value="fileW.txt"/>
+            <StringItem index="23" value="fileX.txt"/>
+            <StringItem index="24" value="fileY.txt"/>
+            <StringItem index="25" value="fileZ.txt"/>
+            <StringItem index="26" value="fileAA.txt"/>
+            <StringItem index="27" value="fileAB.txt"/>
+            <StringItem index="28" value="fileAC.txt"/>
+            <StringItem index="29" value="fileAD.txt"/>
+            <StringItem index="30" value="fileAE.txt"/>
+            <StringItem index="31" value="fileAF.txt"/>
+            <StringItem index="32" value="fileAG.txt"/>
+            <StringItem index="33" value="fileAH.txt"/>
+            <StringItem index="34" value="fileAI.txt"/>
+            <StringItem index="35" value="fileAJ.txt"/>
+            <StringItem index="36" value="fileAK.txt"/>
+            <StringItem index="37" value="fileAL.txt"/>
+            <StringItem index="38" value="fileAM.txt"/>
+            <StringItem index="39" value="fileAN.txt"/>
+            <StringItem index="40" value="fileAO.txt"/>
+            <StringItem index="41" value="fileAP.txt"/>
+            <StringItem index="42" value="fileAQ.txt"/>
+            <StringItem index="43" value="fileAR.txt"/>
+            <StringItem index="44" value="fileAS.txt"/>
+            <StringItem index="45" value="fileAT.txt"/>
+            <StringItem index="46" value="fileAU.txt"/>
+            <StringItem index="47" value="fileAV.txt"/>
+            <StringItem index="48" value="fileAW.txt"/>
+            <StringItem index="49" value="fileAX.txt"/>
+            <StringItem index="50" value="fileAY.txt"/>
+            <StringItem index="51" value="fileAZ.txt"/>
+            <StringItem index="52" value="fileBA.txt"/>
+            <StringItem index="53" value="fileBB.txt"/>
+            <StringItem index="54" value="fileBC.txt"/>
+            <StringItem index="55" value="fileBD.txt"/>
+            <StringItem index="56" value="fileBE.txt"/>
+            <StringItem index="57" value="fileBF.txt"/>
+            <StringItem index="58" value="fileBG.txt"/>
+            <StringItem index="59" value="fileBH.txt"/>
+            <StringItem index="60" value="fileBI.txt"/>
+            <StringItem index="61" value="fileBJ.txt"/>
+            <StringItem index="62" value="fileBK.txt"/>
+            <StringItem index="63" value="fileBL.txt"/>
+            <StringItem index="64" value="fileBM.txt"/>
+            <StringItem index="65" value="fileBN.txt"/>
+            <StringItem index="66" value="fileBO.txt"/>
+            <StringItem index="67" value="fileBP.txt"/>
+            <StringItem index="68" value="fileBQ.txt"/>
+            <StringItem index="69" value="fileBR.txt"/>
+            <StringItem index="70" value="fileBS.txt"/>
+            <StringItem index="71" value="fileBT.txt"/>
+            <StringItem index="72" value="fileBU.txt"/>
+            <StringItem index="73" value="fileBV.txt"/>
+            <StringItem index="74" value="fileBW.txt"/>
+            <StringItem index="75" value="fileBX.txt"/>
+            <StringItem index="76" value="fileBY.txt"/>
+            <StringItem index="77" value="fileBZ.txt"/>
+            <StringItem index="78" value="fileCA.txt"/>
+            <StringItem index="79" value="fileCB.txt"/>
+            <StringItem index="80" value="fileCC.txt"/>
+            <StringItem index="81" value="fileCD.txt"/>
+            <StringItem index="82" value="fileCE.txt"/>
+            <StringItem index="83" value="fileCF.txt"/>
+            <StringItem index="84" value="fileCG.txt"/>
+            <StringItem index="85" value="fileCH.txt"/>
+            <StringItem index="86" value="fileCI.txt"/>
+            <StringItem index="87" value="fileCJ.txt"/>
+            <StringItem index="88" value="fileCK.txt"/>
+            <StringItem index="89" value="fileCL.txt"/>
+            <StringItem index="90" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JComboBox" name="IO_Protection_Disk2_ComboBox">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="3"/>
+        </Property>
+        <Property name="model" type="javax.swing.ComboBoxModel" editor="org.netbeans.modules.form.editors2.ComboBoxModelEditor">
+          <StringArray count="91">
+            <StringItem index="0" value="fileA.txt"/>
+            <StringItem index="1" value="fileB.txt"/>
+            <StringItem index="2" value="fileC.txt"/>
+            <StringItem index="3" value="fileD.txt"/>
+            <StringItem index="4" value="fileE.txt"/>
+            <StringItem index="5" value="fileF.txt"/>
+            <StringItem index="6" value="fileG.txt"/>
+            <StringItem index="7" value="fileH.txt"/>
+            <StringItem index="8" value="fileI.txt"/>
+            <StringItem index="9" value="fileJ.txt"/>
+            <StringItem index="10" value="fileK.txt"/>
+            <StringItem index="11" value="fileL.txt"/>
+            <StringItem index="12" value="fileM.txt"/>
+            <StringItem index="13" value="fileN.txt"/>
+            <StringItem index="14" value="fileO.txt"/>
+            <StringItem index="15" value="fileP.txt"/>
+            <StringItem index="16" value="fileQ.txt"/>
+            <StringItem index="17" value="fileR.txt"/>
+            <StringItem index="18" value="fileS.txt"/>
+            <StringItem index="19" value="fileT.txt"/>
+            <StringItem index="20" value="fileU.txt"/>
+            <StringItem index="21" value="fileV.txt"/>
+            <StringItem index="22" value="fileW.txt"/>
+            <StringItem index="23" value="fileX.txt"/>
+            <StringItem index="24" value="fileY.txt"/>
+            <StringItem index="25" value="fileZ.txt"/>
+            <StringItem index="26" value="fileAA.txt"/>
+            <StringItem index="27" value="fileAB.txt"/>
+            <StringItem index="28" value="fileAC.txt"/>
+            <StringItem index="29" value="fileAD.txt"/>
+            <StringItem index="30" value="fileAE.txt"/>
+            <StringItem index="31" value="fileAF.txt"/>
+            <StringItem index="32" value="fileAG.txt"/>
+            <StringItem index="33" value="fileAH.txt"/>
+            <StringItem index="34" value="fileAI.txt"/>
+            <StringItem index="35" value="fileAJ.txt"/>
+            <StringItem index="36" value="fileAK.txt"/>
+            <StringItem index="37" value="fileAL.txt"/>
+            <StringItem index="38" value="fileAM.txt"/>
+            <StringItem index="39" value="fileAN.txt"/>
+            <StringItem index="40" value="fileAO.txt"/>
+            <StringItem index="41" value="fileAP.txt"/>
+            <StringItem index="42" value="fileAQ.txt"/>
+            <StringItem index="43" value="fileAR.txt"/>
+            <StringItem index="44" value="fileAS.txt"/>
+            <StringItem index="45" value="fileAT.txt"/>
+            <StringItem index="46" value="fileAU.txt"/>
+            <StringItem index="47" value="fileAV.txt"/>
+            <StringItem index="48" value="fileAW.txt"/>
+            <StringItem index="49" value="fileAX.txt"/>
+            <StringItem index="50" value="fileAY.txt"/>
+            <StringItem index="51" value="fileAZ.txt"/>
+            <StringItem index="52" value="fileBA.txt"/>
+            <StringItem index="53" value="fileBB.txt"/>
+            <StringItem index="54" value="fileBC.txt"/>
+            <StringItem index="55" value="fileBD.txt"/>
+            <StringItem index="56" value="fileBE.txt"/>
+            <StringItem index="57" value="fileBF.txt"/>
+            <StringItem index="58" value="fileBG.txt"/>
+            <StringItem index="59" value="fileBH.txt"/>
+            <StringItem index="60" value="fileBI.txt"/>
+            <StringItem index="61" value="fileBJ.txt"/>
+            <StringItem index="62" value="fileBK.txt"/>
+            <StringItem index="63" value="fileBL.txt"/>
+            <StringItem index="64" value="fileBM.txt"/>
+            <StringItem index="65" value="fileBN.txt"/>
+            <StringItem index="66" value="fileBO.txt"/>
+            <StringItem index="67" value="fileBP.txt"/>
+            <StringItem index="68" value="fileBQ.txt"/>
+            <StringItem index="69" value="fileBR.txt"/>
+            <StringItem index="70" value="fileBS.txt"/>
+            <StringItem index="71" value="fileBT.txt"/>
+            <StringItem index="72" value="fileBU.txt"/>
+            <StringItem index="73" value="fileBV.txt"/>
+            <StringItem index="74" value="fileBW.txt"/>
+            <StringItem index="75" value="fileBX.txt"/>
+            <StringItem index="76" value="fileBY.txt"/>
+            <StringItem index="77" value="fileBZ.txt"/>
+            <StringItem index="78" value="fileCA.txt"/>
+            <StringItem index="79" value="fileCB.txt"/>
+            <StringItem index="80" value="fileCC.txt"/>
+            <StringItem index="81" value="fileCD.txt"/>
+            <StringItem index="82" value="fileCE.txt"/>
+            <StringItem index="83" value="fileCF.txt"/>
+            <StringItem index="84" value="fileCG.txt"/>
+            <StringItem index="85" value="fileCH.txt"/>
+            <StringItem index="86" value="fileCI.txt"/>
+            <StringItem index="87" value="fileCJ.txt"/>
+            <StringItem index="88" value="fileCK.txt"/>
+            <StringItem index="89" value="fileCL.txt"/>
+            <StringItem index="90" value=" "/>
+          </StringArray>
+        </Property>
+      </Properties>
+      <AuxValues>
+        <AuxValue name="JavaCodeGenerator_TypeParameters" type="java.lang.String" value="&lt;String&gt;"/>
+      </AuxValues>
+    </Component>
+    <Component class="javax.swing.JButton" name="Hardware_Protection_Button">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="Validate"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="Hardware_Protection_ButtonActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtQuantum">
+      <Properties>
+        <Property name="horizontalAlignment" type="int" value="0"/>
+        <Property name="text" type="java.lang.String" value="0"/>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="jLabel22">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Arial" size="12" style="1"/>
+        </Property>
+        <Property name="text" type="java.lang.String" value="RR"/>
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>
